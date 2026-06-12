@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "glued:block/magic_glued_floor" },
+    "facing=south": { "model": "glued:block/magic_glued_floor", "y": 180 },
+    "facing=west":  { "model": "glued:block/magic_glued_floor", "y": 270 },
+    "facing=east":  { "model": "glued:block/magic_glued_floor", "y": 90 }
+  }
+}

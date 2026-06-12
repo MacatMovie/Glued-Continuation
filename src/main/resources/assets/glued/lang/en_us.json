@@ -1,0 +1,19 @@
+{
+  "item.glued.glue": "Glue",
+  "item.glued.magic_glue": "Magic-Glue",
+  "item.glued.invisible_glue": "Invisible-Glue",
+
+  "item.glued.glue.tooltip.1": "Sticks non-aggressive mobs to the ground.",
+  "item.glued.glue.tooltip.2": "Aggressive mobs can break free.",
+  "item.glued.magic_glue.tooltip.1": "Works for a limited time.",
+  "item.glued.magic_glue.tooltip.2": "Can also glue aggressive mobs.",
+  "item.glued.invisible_glue.tooltip.1": "Works like regular Glue.",
+  "item.glued.invisible_glue.tooltip.2": "The stain is almost invisible.",
+
+  "block.glued.glued_floor": "Glued Floor",
+  "block.glued.magic_glued_floor": "Magic-glued Floor",
+  "block.glued.invisible_glued_floor": "Invisible glued Floor",
+
+  "itemGroup.glued": "Glued",
+  "itemGroup.glued_tab": "Glued"
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "glued:block/invisible_glued_floor"
+    }
+  }
+}

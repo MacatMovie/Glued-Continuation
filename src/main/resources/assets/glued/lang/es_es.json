@@ -1,0 +1,15 @@
+{
+  "item.glued.glue": "Pegamento",
+  "item.glued.magic_glue": "Pegamento-mágico",
+  "item.glued.invisible_glue": "Pegamento invisible",
+  "block.glued.glued_floor": "Suelo con Pegamento-Mágico",
+  "item.glued.invisible_glued_floor": "Suelo con pegamento invisible",
+  "itemGroup.glued": "Glued",
+  "itemGroup.glued_tab": "Glued",
+  "item.glued.glue.tooltip.1": "Sticks non-aggressive mobs to the ground.",
+  "item.glued.glue.tooltip.2": "Aggressive mobs can break free.",
+  "item.glued.magic_glue.tooltip.1": "Works for a limited time.",
+  "item.glued.magic_glue.tooltip.2": "Can also glue aggressive mobs.",
+  "item.glued.invisible_glue.tooltip.1": "Works like regular Glue.",
+  "item.glued.invisible_glue.tooltip.2": "The stain is almost invisible."
+}

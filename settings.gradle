@@ -1,0 +1,14 @@
+pluginManagement {
+    repositories {
+        mavenLocal()
+        maven { url = 'https://maven.neoforged.net/releases' }
+        gradlePluginPortal()
+    }
+}
+
+// Do not force dependencyResolutionManagement here.
+// ModDevGradle adds the required Mojang/NeoForge/GitHub package repositories itself.
+// Forcing PREFER_SETTINGS or FAIL_ON_PROJECT_REPOS can hide those plugin-added repositories
+// and break dependencies like com.mojang:logging and minecraft-dependencies.
+
+rootProject.name = 'glued-neoforge-1.21.1'
