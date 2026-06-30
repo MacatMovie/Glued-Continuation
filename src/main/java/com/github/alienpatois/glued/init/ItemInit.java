@@ -19,4 +19,7 @@ public class ItemInit {
     public static final DeferredHolder<Item, Item> INVISIBLE_GLUE = CreativeTabInit.addToTab(
             ITEMS.register("invisible_glue", () -> new Glue(2, new Item.Properties().stacksTo(10).setNoRepair()))
     );
+    public static final DeferredHolder<Item, Item> STRONG_GLUE = CreativeTabInit.addToTab(
+            ITEMS.register("strong_glue", () -> new Glue(3, new Item.Properties().stacksTo(10).setNoRepair()))
+    );
 }

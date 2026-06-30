@@ -1,0 +1,8 @@
+{
+  "parent": "glued:block/glued_floor",
+  "render_type": "translucent",
+  "textures": {
+    "0": "glued:block/strong_glued_floor",
+    "particle": "glued:block/strong_glued_floor"
+  }
+}

@@ -1,15 +1,24 @@
 {
   "item.glued.glue": "Pegamento",
-  "item.glued.magic_glue": "Pegamento-mágico",
+  "item.glued.magic_glue": "Pegamento mágico",
   "item.glued.invisible_glue": "Pegamento invisible",
-  "block.glued.glued_floor": "Suelo con Pegamento-Mágico",
+  "block.glued.glued_floor": "Suelo con pegamento",
   "item.glued.invisible_glued_floor": "Suelo con pegamento invisible",
   "itemGroup.glued": "Glued",
   "itemGroup.glued_tab": "Glued",
-  "item.glued.glue.tooltip.1": "Sticks non-aggressive mobs to the ground.",
+  "item.glued.glue.tooltip.1": "Sticks mobs to the ground.",
   "item.glued.glue.tooltip.2": "Aggressive mobs can break free.",
   "item.glued.magic_glue.tooltip.1": "Works for a limited time.",
   "item.glued.magic_glue.tooltip.2": "Can also glue aggressive mobs.",
   "item.glued.invisible_glue.tooltip.1": "Works like regular Glue.",
-  "item.glued.invisible_glue.tooltip.2": "The stain is almost invisible."
+  "item.glued.invisible_glue.tooltip.2": "The stain is almost invisible.",
+  "item.glued.strong_glue": "Strong Glue",
+  "item.glued.strong_glue.tooltip.1": "Permanently sticks mobs to the ground.",
+  "item.glued.strong_glue.tooltip.2": "Aggressive mobs cannot break free.",
+  "item.glued.strong_glue.tooltip.restricted": "Restricted to Creative mode by config.",
+  "item.glued.strong_glue.tooltip.disabled": "Disabled by config.",
+  "block.glued.strong_glued_floor": "Suelo con pegamento fuerte",
+  "item.glued.strong_glued_floor": "Suelo con pegamento fuerte",
+  "block.glued.magic_glued_floor": "Suelo con pegamento mágico",
+  "block.glued.invisible_glued_floor": "Suelo con pegamento invisible"
 }

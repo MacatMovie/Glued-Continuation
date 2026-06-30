@@ -1,6 +1,7 @@
 package com.github.alienpatois.glued.init;
 
 import com.github.alienpatois.glued.Glued;
+import com.github.alienpatois.glued.common.config.GluedConfig;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
@@ -22,12 +23,19 @@ public class CreativeTabInit {
             () -> CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.glued_tab"))
                     .icon(() -> new ItemStack(ItemInit.GLUE.get()))
-                    .displayItems((displayParams, output) -> GLUED_TAB_ITEMS.forEach(itemLike -> output.accept(itemLike.get())))
+                    .displayItems((displayParams, output) -> GLUED_TAB_ITEMS.forEach(itemLike -> {
+                        ItemLike resolvedItem = itemLike.get();
+                        if (!GluedConfig.isStrongGlueEnabled() && isStrongGlueEntry(resolvedItem)) return;
+                        output.accept(resolvedItem);
+                    }))
                     .build()
     );
 
     public static <T extends Item> DeferredHolder<Item, T> addToTab(DeferredHolder<Item, T> itemLike) {
         GLUED_TAB_ITEMS.add(itemLike);
         return itemLike;
+    }
+    private static boolean isStrongGlueEntry(ItemLike itemLike) {
+        return itemLike == ItemInit.STRONG_GLUE.get();
     }
 }

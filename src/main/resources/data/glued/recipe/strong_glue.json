@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "glued:strong_glue_recipe_enabled"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MSM",
+    "SGS",
+    "MSM"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:magma_cream"
+    },
+    "S": {
+      "item": "minecraft:slime_ball"
+    },
+    "G": {
+      "item": "glued:glue"
+    }
+  },
+  "result": {
+    "id": "glued:strong_glue",
+    "count": 1
+  }
+}

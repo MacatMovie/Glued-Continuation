@@ -8,7 +8,7 @@ version = "v${mod_version}"
 group = mod_group_id
 
 base {
-    archivesName = "Glued-NeoForge-${minecraft_version}"
+    archivesName = "Glued-Reborn-NeoForge-${minecraft_version}"
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
