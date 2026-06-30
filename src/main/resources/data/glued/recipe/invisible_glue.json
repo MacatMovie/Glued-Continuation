@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    { "item": "glued:glue" },
-    { "item": "minecraft:glass" }
-  ],
-  "result": { "id": "glued:invisible_glue", "count": 1 }
-}

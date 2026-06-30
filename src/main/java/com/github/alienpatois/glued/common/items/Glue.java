@@ -33,7 +33,7 @@ public class Glue extends Item {
     }
 
     @Override
-    public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltipComponents, TooltipFlag tooltipFlag) {
+    public void appendHoverText(ItemStack stack, Level level, List<Component> tooltipComponents, TooltipFlag tooltipFlag) {
         String keyBase = switch (glueType) {
             case 1 -> "item.glued.magic_glue.tooltip";
             case 2 -> "item.glued.invisible_glue.tooltip";
@@ -49,7 +49,7 @@ public class Glue extends Item {
                 tooltipComponents.add(Component.translatable("item.glued.strong_glue.tooltip.restricted").withStyle(ChatFormatting.YELLOW));
             }
         }
-        super.appendHoverText(stack, context, tooltipComponents, tooltipFlag);
+        super.appendHoverText(stack, level, tooltipComponents, tooltipFlag);
     }
 
     @Override

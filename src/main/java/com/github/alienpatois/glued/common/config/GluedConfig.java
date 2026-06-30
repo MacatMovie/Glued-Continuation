@@ -5,21 +5,21 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.boss.wither.WitherBoss;
 import net.minecraft.world.entity.monster.warden.Warden;
-import net.neoforged.neoforge.common.ModConfigSpec;
+import net.minecraftforge.common.ForgeConfigSpec;
 
 import java.util.List;
 import java.util.Locale;
 
 public final class GluedConfig {
-    public static final ModConfigSpec SPEC;
+    public static final ForgeConfigSpec SPEC;
 
-    public static final ModConfigSpec.BooleanValue ENABLE_STRONG_GLUE;
-    public static final ModConfigSpec.BooleanValue STRONG_GLUE_CREATIVE_ONLY;
-    public static final ModConfigSpec.BooleanValue STRONG_GLUE_AFFECTS_BOSSES;
-    public static final ModConfigSpec.ConfigValue<List<? extends String>> STRONG_GLUE_MOB_BLACKLIST;
+    public static final ForgeConfigSpec.BooleanValue ENABLE_STRONG_GLUE;
+    public static final ForgeConfigSpec.BooleanValue STRONG_GLUE_CREATIVE_ONLY;
+    public static final ForgeConfigSpec.BooleanValue STRONG_GLUE_AFFECTS_BOSSES;
+    public static final ForgeConfigSpec.ConfigValue<List<? extends String>> STRONG_GLUE_MOB_BLACKLIST;
 
     static {
-        ModConfigSpec.Builder builder = new ModConfigSpec.Builder();
+        ForgeConfigSpec.Builder builder = new ForgeConfigSpec.Builder();
 
         builder.push("strong_glue");
         ENABLE_STRONG_GLUE = builder

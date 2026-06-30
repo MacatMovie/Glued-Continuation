@@ -8,7 +8,7 @@ import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
-import net.neoforged.neoforge.event.tick.EntityTickEvent;
+import net.minecraftforge.event.entity.living.LivingEvent;
 
 import java.util.Collections;
 import java.util.List;
@@ -168,7 +168,7 @@ public final class GluedAiManager {
         lookState.hasTargetYaw = true;
     }
 
-    public static void onEntityTickPost(EntityTickEvent.Post event) {
+    public static void onLivingTick(LivingEvent.LivingTickEvent event) {
         if (event.getEntity().level().isClientSide()) return;
         if (!(event.getEntity() instanceof Mob mob)) return;
 

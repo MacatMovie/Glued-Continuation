@@ -1,41 +1,57 @@
 plugins {
-    id 'java-library'
+    id 'eclipse'
+    id 'idea'
     id 'maven-publish'
-    id 'net.neoforged.moddev' version '2.0.107'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
 }
 
 version = "v${mod_version}"
 group = mod_group_id
 
 base {
-    archivesName = "Glued-Reborn-NeoForge-${minecraft_version}"
+    archivesName = "Glued-Reborn-Forge-${minecraft_version}"
 }
 
-java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
-neoForge {
-    version = neo_version
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version
 
     runs {
         client {
-            client()
-            systemProperty 'neoforge.enabledGameTestNamespaces', mod_id
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+            mods {
+                glued {
+                    source sourceSets.main
+                }
+            }
         }
-        server {
-            server()
-            programArgument '--nogui'
-            systemProperty 'neoforge.enabledGameTestNamespaces', mod_id
-        }
-    }
 
-    mods {
-        glued {
-            sourceSet sourceSets.main
+        server {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+            args '--nogui'
+            mods {
+                glued {
+                    source sourceSets.main
+                }
+            }
         }
     }
 }
 
 sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+repositories {
+    // ForgeGradle adds the required Forge/Minecraft repositories.
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+}
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
@@ -44,16 +60,17 @@ tasks.withType(JavaCompile).configureEach {
 processResources {
     def replaceProperties = [
             minecraft_version: minecraft_version,
-            neo_version      : neo_version,
-            mod_id           : mod_id,
-            mod_name         : mod_name,
-            mod_license      : mod_license,
-            mod_version      : mod_version,
-            mod_authors      : mod_authors,
-            mod_description  : mod_description
+            forge_version    : forge_version,
+            loader_version   : loader_version,
+            mod_id          : mod_id,
+            mod_name        : mod_name,
+            mod_license     : mod_license,
+            mod_version     : mod_version,
+            mod_authors     : mod_authors,
+            mod_description : mod_description
     ]
     inputs.properties replaceProperties
-    filesMatching(['META-INF/neoforge.mods.toml']) {
+    filesMatching(['META-INF/mods.toml']) {
         expand replaceProperties
     }
 }

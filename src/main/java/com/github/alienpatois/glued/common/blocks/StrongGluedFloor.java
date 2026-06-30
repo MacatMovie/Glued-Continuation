@@ -2,7 +2,6 @@ package com.github.alienpatois.glued.common.blocks;
 
 import com.github.alienpatois.glued.common.blocks.entities.StrongGluedFloorEntity;
 import com.github.alienpatois.glued.init.BlockEntityInit;
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.level.BlockGetter;
@@ -22,16 +21,10 @@ import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 public class StrongGluedFloor extends BaseEntityBlock {
-    public static final MapCodec<StrongGluedFloor> CODEC = simpleCodec(StrongGluedFloor::new);
     protected static final VoxelShape SHAPE = Shapes.or(Shapes.empty(), Block.box(0.0D, 0.0D, 0.0D, 16.0D, 0.8D, 16.0D));
 
     public StrongGluedFloor(Properties properties) {
         super(properties);
-    }
-
-    @Override
-    protected MapCodec<? extends BaseEntityBlock> codec() {
-        return CODEC;
     }
 
     @Override
